@@ -1,7 +1,7 @@
 {
  "mare": {"pos": [-60, -3110, 2.2], "mira": [-215, -1650, 9], "fov": 11, "px": [1920, 1080], "luce": "alba", "porto": false, "ora": 425, "barca": [105, 0.42, 2.7], "campioni": 48, "vicino": 0.1},
- "scalo": {"pos": [-2590, -1690, 105], "mira": [-2190, -1330, 0], "fov": 40, "px": [1920, 1080], "luce": "pomeriggio", "ora": 960, "campioni": 40, "porto": false, "aria": 6, "luminosita": -0.55},
- "scalo-v": {"pos": [-2590, -1690, 125], "mira": [-2230, -1366, 20], "fov": 58, "px": [810, 1440], "luce": "pomeriggio", "ora": 960, "campioni": 40, "porto": false, "aria": 3},
+ "scalo": {"pos": [-2352, -1282, 34], "mira": [-2135, -1520, -16], "fov": 42, "px": [1920, 1080], "luce": "pomeriggio", "ora": 960, "campioni": 40, "porto": false, "aria": 6, "luminosita": -0.55},
+ "scalo-v": {"pos": [-2345, -1288, 40], "mira": [-2140, -1530, -14], "fov": 44, "px": [810, 1440], "luce": "pomeriggio", "ora": 960, "campioni": 40, "porto": false, "aria": 3, "luminosita": -0.55},
  "corte": {"pos": [176, 962, 46], "mira": [150, 1046, 2], "fov": 46, "px": [1920, 1080], "luce": "pomeriggio", "campioni": 56},
  "corte-suolo": {"pos": [176, 962, 46], "mira": [150, 1046, 2], "fov": 46, "px": [1920, 1080], "luce": "maquette", "campioni": 48, "esp": -0.1},
  "corte-energia": {"pos": [176, 962, 46], "mira": [150, 1046, 2], "fov": 46, "px": [1920, 1080], "luce": "maquette", "campioni": 48, "esp": -0.3},
@@ -19,6 +19,8 @@
  "corte-suolo-v": {"pos": [172, 955, 56], "mira": [156, 1046, 6], "fov": 62, "px": [810, 1440], "luce": "maquette", "campioni": 40, "esp": -0.1},
  "corte-energia-v": {"pos": [172, 955, 56], "mira": [156, 1046, 6], "fov": 62, "px": [810, 1440], "luce": "maquette", "campioni": 40, "esp": -0.3},
  "distretto-v": {"pos": [-2330, -3600, 270], "mira": [-1700, -2920, 20], "fov": 56, "px": [810, 1440], "luce": "pomeriggio", "ora": 960, "campioni": 48, "aria": 6, "luminosita": -0.55},
+ "cambio": {"pos": [-3.6, -31, 1.9], "mira": [-21.5, 0, 2.7], "fov": 50, "px": [1920, 1080], "luce": "pomeriggio", "ora": 590, "vicino": 0.1, "campioni": 64},
+ "cambio-v": {"pos": [-2.6, -32, 2.2], "mira": [-9.5, 0, 2.6], "fov": 62, "px": [810, 1440], "luce": "pomeriggio", "ora": 590, "vicino": 0.1, "campioni": 56},
  "portico": {"pos": [-34.9, 48.75, 1.72], "mira": [-20.9, 31.6, 2.3], "fov": 52, "px": [1920, 1080], "luce": "pomeriggio", "ora": 970, "vicino": 0.1, "campioni": 64},
  "portico-v": {"pos": [-34.9, 48.75, 1.72], "mira": [-21.9, 31.2, 2.55], "fov": 78, "px": [810, 1440], "luce": "pomeriggio", "ora": 970, "vicino": 0.1, "campioni": 56},
  "portico-sera": {"pos": [-34.9, 48.75, 1.72], "mira": [-20.9, 31.6, 2.3], "fov": 52, "px": [1920, 1080], "luce": "sera", "ora": 1200, "luminosita": 0.3, "vicino": 0.1, "campioni": 72},
